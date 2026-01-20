@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming Hub - თქვენი თამაშების სამყარო</title>
+    <script src="./script.js"></script>
+</head>
+<body>
+    
+<!-- ===== Header / Navigation ===== -->
+<header id="header">
+    <nav>
+        <div class="logo">GAMING HUB</div>
+
+        <!-- ნავიგაციის ლინკები -->
+        <ul class="nav-links">
+            <li><a href="#home">მთავარი</a></li>
+            <li><a href="#games">თამაშები</a></li>
+            <li><a href="#features">ფიჩერები</a></li>
+            <li><a href="#categories">კატეგორიები</a></li>
+            <li><a href="#contact">კონტაქტი</a></li>
+        </ul>
+
+        <!-- Burger მენიუ (მობილურისთვის) -->
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+</header>
+
+<!-- ===== Hero Section ===== -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>თქვენი თამაშების სამყარო</h1>
+        <p>აღმოაჩინე ათასობით საუკეთესო თამაში ერთ ადგილას</p>
+        <a href="#games" class="cta-button">დაიწყე თამაში</a>
+    </div>
+</section>
+
+<!-- ===== Games Section (API) ===== -->
+<section class="games-section" id="games">
+    <h2 class="section-title">რჩეული თამაშები</h2>
+
+    <!-- აქ ჩაიტვირთება თამაშები API-დან -->
+    <div class="games-grid" id="gamesGrid">
+        <div class="loading">
+            <div class="spinner"></div>
+            <p>იტვირთება თამაშები...</p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== Features Section ===== -->
+<section class="features-section" id="features">
+    <h2 class="section-title">რატომ ჩვენ?</h2>
+
+    <div class="features-grid">
+        <div class="feature-card">
+            <div class="feature-icon">🎮</div>
+            <h3>უზარმაზარი არჩევანი</h3>
+            <p>ათასობით თამაში სხვადასხვა ჟანრიდან</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>სწრაფი ჩატვირთვა</h3>
+            <p>ოპტიმიზებული პერფორმანსი</p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== Categories ===== -->
+<section class="categories-section" id="categories">
+    <h2 class="section-title">პოპულარული კატეგორიები</h2>
+
+    <div class="categories-grid">
+        <div class="category-card"><span>🎯 შუტერები</span></div>
+        <div class="category-card"><span>⚔️ RPG</span></div>
+        <div class="category-card"><span>🏎️ რბოლები</span></div>
+    </div>
+</section>
+
+<!-- ===== Registration Form ===== -->
+<section class="newsletter-section" id="contact">
+    <div class="newsletter-container">
+        <h2 class="section-title">დარეგისტრირდი</h2>
+
+        <form id="registrationForm">
+            <div class="form-group">
+                <label>სრული სახელი</label>
+                <input type="text" id="fullname">
+                <span class="error-message">მინიმუმ 3 სიმბოლო</span>
+            </div>
+
+            <div class="form-group">
+                <label>ელ-ფოსტა</label>
+                <input type="email" id="email">
+                <span class="error-message">არასწორი ელ-ფოსტა</span>
+            </div>
+
+            <div class="form-group">
+                <label>პაროლი</label>
+                <div class="password-wrapper">
+                    <input type="password" id="password">
+                    <span class="toggle-password" onclick="togglePassword()">👁️</span>
+                </div>
+                <span class="error-message">ძლიერი პაროლი აუცილებელია</span>
+            </div>
+
+            <button type="submit" class="cta-button">რეგისტრაცია</button>
+        </form>
+    </div>
+</section>
+
+<!-- ===== Scroll To Top ===== -->
+<div class="scroll-top" id="scrollTop" onclick="scrollToTop()">↑</div>
+
+<div id="cookie-banner" class="cookie-box">
+    <p>ჩვენ ვიყენებთ ქუქიებს საუკეთესო გამოცდილებისთვის.</p>
+    <button onclick="acceptCookies()">ვეთანხმები</button>
+</div>
+
+<footer>
+    <p>&copy; 2026 Gaming Hub. ყველა უფლება დაცულია.</p>
+</footer>
+
+<!-- გარე JavaScript ფაილი -->
+<script src="script.js"></script>
+</body>
+</html>
